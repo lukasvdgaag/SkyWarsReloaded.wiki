@@ -1,5 +1,5 @@
 # SkywarsReloaded Wiki
-## Wiki by the staff team of SkywarsReloaded Updated 1.16.x - For version 5.3.0
+## Wiki by the staff team of SkywarsReloaded Updated 1.16.x - For version 5.3.3
 Welcome to the SkywarsReloaded wiki. This will provide all the necessary information to install, setup, configure and debug the SkywarsReloaded Updated plugin.
 (SkywarsReloaded UPDATED | 1.16 Support! | New features! | 1.8x - 1.16x)
 ***
